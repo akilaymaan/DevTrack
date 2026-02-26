@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Senior Frontend Engineer",
+    "company": "TechNova Solutions",
+    "description": "We are looking for an experienced frontend engineer to lead the development of our core web platform. You will work closely with the design and backend teams to deliver high-quality user experiences.",
+    "tags": ["React", "TypeScript", "Tailwind CSS"],
+    "salary": "$130k - $160k"
+  },
+  {
+    "id": "2",
+    "title": "Backend Developer",
+    "company": "CloudSync HQ",
+    "description": "Join our infrastructure team to scale our microservices. You'll be optimizing high-traffic endpoints and migrating legacy systems to a modern Node.js stack.",
+    "tags": ["Node.js", "Express", "PostgreSQL", "Docker"],
+    "salary": "$115k - $145k"
+  },
+  {
+    "id": "3",
+    "title": "Full Stack Engineer",
+    "company": "NextGen AI",
+    "description": "Help us build the next generation of AI-powered developer tools. You will be touching every part of the stack from database schema design to frontend component construction.",
+    "tags": ["Next.js", "React", "Python", "MongoDB"],
+    "salary": "$140k - $180k"
+  },
+  {
+    "id": "4",
+    "title": "UI/UX Developer",
+    "company": "PixelPerfect Studios",
+    "description": "Merge design and engineering by building interactive, pixel-perfect UI components for our varied client base.",
+    "tags": ["Vue.js", "CSS Animations", "Figma", "Tailwind CSS"],
+    "salary": "$90k - $120k"
+  },
+  {
+    "id": "5",
+    "title": "DevOps Engineer",
+    "company": "ScaleFast Inc",
+    "description": "Maintain and improve our CI/CD pipelines and AWS infrastructure. Security and uptime are our top priorities.",
+    "tags": ["AWS", "Kubernetes", "Terraform", "CI/CD"],
+    "salary": "$150k - $190k"
+  },
+  {
+    "id": "6",
+    "title": "React Native Developer",
+    "company": "Appify Mobile",
+    "description": "Build high-performance, cross-platform mobile experiences for a massive audience.",
+    "tags": ["React Native", "TypeScript", "Redux", "iOS/Android"],
+    "salary": "$125k - $165k"
+  },
+  {
+    "id": "7",
+    "title": "Database Administrator",
+    "company": "DataHub Enterprises",
+    "description": "Oversee our vast database clusters, optimize slow queries, and architect resilient data models.",
+    "tags": ["PostgreSQL", "Redis", "Elasticsearch", "SQL"],
+    "salary": "$110k - $140k"
+  },
+  {
+    "id": "8",
+    "title": "Lead Software Architect",
+    "company": "Fintech Solutions",
+    "description": "Design the foundation of a highly secure, high-throughput payment processing system from the ground up.",
+    "tags": ["Go", "Microservices", "System Design", "Kafka"],
+    "salary": "$180k - $220k"
+  },
+  {
+    "id": "9",
+    "title": "Junior Web Developer",
+    "company": "Launchpad Startup",
+    "description": "Great opportunity for a motivated junior dev to learn full-stack development in a fast-paced environment.",
+    "tags": ["HTML/CSS", "JavaScript", "React", "Git"],
+    "salary": "$70k - $90k"
+  },
+  {
+    "id": "10",
+    "title": "Machine Learning Engineer",
+    "company": "Visionary AI",
+    "description": "Develop and deploy computer vision models to production environments.",
+    "tags": ["Python", "PyTorch", "TensorFlow", "C++"],
+    "salary": "$160k - $210k"
+  },
+  {
+    "id": "11",
+    "title": "Security Analyst & Engineer",
+    "company": "CyberShield Defense",
+    "description": "Audit codebases, find vulnerabilities, and implement robust security patches across our enterprise systems.",
+    "tags": ["Pen Testing", "Python", "Go", "Network Security"],
+    "salary": "$145k - $175k"
+  },
+  {
+    "id": "12",
+    "title": "Frontend Software Engineer",
+    "company": "E-Commerce Dynamics",
+    "description": "Build highly converting product pages, streamline the checkout flow, and optimize performance for our massive storefront.",
+    "tags": ["Next.js", "React", "GraphQL", "Tailwind CSS"],
+    "salary": "$120k - $155k"
+  },
+  {
+    "id": "13",
+    "title": "Blockchain Developer",
+    "company": "Decentralized Web",
+    "description": "Write and audit smart contracts, and build web3 integrated frontend applications.",
+    "tags": ["Solidity", "Web3.js", "React", "Hardhat"],
+    "salary": "$150k - $200k"
+  },
+  {
+    "id": "14",
+    "title": "QA Automation Engineer",
+    "company": "Reliable Software",
+    "description": "Design end-to-end testing frameworks to ensure our software deploys are completely bug-free.",
+    "tags": ["Cypress", "Playwright", "TypeScript", "Jest"],
+    "salary": "$100k - $130k"
+  },
+  {
+    "id": "15",
+    "title": "Cloud Solutions Engineer",
+    "company": "SkyHigh Cloud",
+    "description": "Work directly with Fortune 500 companies to architect their move to our advanced cloud infrastructure.",
+    "tags": ["Azure", "AWS", "GCP", "Architecture"],
+    "salary": "$140k - $180k"
+  }
+]
